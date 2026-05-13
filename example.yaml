@@ -1,0 +1,20 @@
+name: Conor Cosnett
+title: Developer Success Engineer
+contact:
+  - conorcosnett@gmail.com
+  - github.com/ccosnett
+  - Atlantic/Canary
+summary: >
+  Engineer focused on unblocking developers with docs, demos, debugging,
+  and fast prototypes.
+sections:
+  - title: Experience
+    items:
+      - Wolfram Research: support, tooling, docs, debugging, customer unblock
+      - Built demos and examples that reduced ramp time for developers
+  - title: Skills
+    items:
+      - Python
+      - APIs
+      - Developer support
+      - Technical writing
